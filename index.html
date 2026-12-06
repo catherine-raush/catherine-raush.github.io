@@ -18,7 +18,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&amp;family=Nunito:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="style.css" rel="stylesheet"/>
+<link href="style.css?v=12" rel="stylesheet"/>
 </head>
 <body>
 <div aria-hidden="true" class="scroll-progress"></div>
@@ -50,10 +50,6 @@
 <header class="hero" id="top">
 <div class="hero-grid">
 <div class="hero-left">
-<div class="hero-chip">
-<span class="chip-dot"></span>
-<span data-i18n="herolab">Deutschlehrerin</span>
-</div>
 <h1 class="hero-title">
 <span data-i18n="heroName">Catherine Raush</span>
 </h1>
@@ -77,28 +73,10 @@
 </div>
 </div>
 </div>
-<div class="level-card">
-<div class="level-card-head">
-<span class="level-label" data-i18n="levelTitle">Dein Weg: A1 → C2</span>
-<span class="level-hint" data-i18n="levelHint">Tippe auf eine Niveaustufe</span>
-</div>
-<div class="level-track" id="levelTrack">
-<div aria-hidden="true" class="level-line">
-<div class="level-line-fill" id="levelLineFill"></div>
-</div>
-<button aria-pressed="false" class="level-dot" data-level="A1" type="button"><span class="dot-circle"></span><span class="dot-label">A1</span></button>
-<button aria-pressed="false" class="level-dot" data-level="A2" type="button"><span class="dot-circle"></span><span class="dot-label">A2</span></button>
-<button aria-pressed="false" class="level-dot" data-level="B1" type="button"><span class="dot-circle"></span><span class="dot-label">B1</span></button>
-<button aria-pressed="false" class="level-dot" data-level="B2" type="button"><span class="dot-circle"></span><span class="dot-label">B2</span></button>
-<button aria-pressed="false" class="level-dot" data-level="C1" type="button"><span class="dot-circle"></span><span class="dot-label">C1</span></button>
-<button aria-pressed="false" class="level-dot" data-level="C2" type="button"><span class="dot-circle"></span><span class="dot-label">C2</span></button>
-</div>
-<p aria-live="polite" class="level-desc" data-i18n="levelDefault" id="levelDesc">Wähle dein aktuelles Niveau</p>
-</div>
 </header>
 <section class="hidden" id="courses">
 <div class="section-head">
-<span class="section-num">02</span>
+<span class="section-mark" aria-hidden="true"></span>
 <h2 class="section-title" data-i18n="servicesTitle">Kurse</h2>
 </div>
 <p class="section-intro teaching-intro" data-i18n="teachingIntro">Im Laufe meiner Tätigkeit als Deutschlehrerin habe ich meinen eigenen Lehrstil entwickelt. Dabei kombiniere ich die Arbeit mit Lehrbüchern mit einem individuellen Ansatz, der sich an den Lernzielen meiner Lernenden orientiert.</p>
@@ -141,35 +119,27 @@
 </div>
 </div>
 </div>
-<div class="materials-block">
-<a class="btn btn-primary materials-link" data-i18n="materialsTitle" id="patreonLink" href="https://www.patreon.com/cw/catherineraush" target="_blank" rel="noopener noreferrer">Materialsammlung</a>
-<span class="materials-caption" data-i18n="materialsCaption">auf Patreon</span>
-</div>
 </section>
 <section class="hidden" id="about">
 <div class="section-head">
-<span class="section-num">03</span>
+<span class="section-mark" aria-hidden="true"></span>
 <h2 class="section-title" data-i18n="aboutTitle">Über mich</h2>
 </div>
 <p class="section-intro" data-i18n="aboutText">Ich bin empathisch und hilfsbereit. Ich habe immer ein offenes Ohr für dich und unterstütze dich gerne beim Deutschlernen, da ich selbst weiß, wie herausfordernd es sein kann, eine Fremdsprache zu lernen.</p>
 <div class="grid-2">
 <div class="card credential-card">
-<span class="credential-emoji">🎓</span>
 <div class="credential-title" data-i18n="cred1">Studium</div>
 <div class="credential-description" data-i18n="cred1desc">Abschluss des Bachelor- sowie Masterstudiums im Bereich Linguistik und Deutsch als Fremdsprache (DaF) an der Sankt Petersburger Staatlichen Universität (2017-2023)</div>
 </div>
 <div class="card credential-card">
-<span class="credential-emoji">📚</span>
 <div class="credential-title" data-i18n="cred2">Erfahrung</div>
 <div class="credential-description" data-i18n="cred2desc">Über 5 Jahre Erfahrung im Einzel- und Gruppenunterricht auf den Niveaustufen A1 bis C1</div>
 </div>
 <div class="card credential-card">
-<span class="credential-emoji">🏅</span>
 <div class="credential-title" data-i18n="cred3">Zertifikate</div>
 <div class="credential-description" data-i18n="cred3desc">Goethe-Zertifikat C1 (2021)<br/>Goethe-Zertifikat C2 (2026)</div>
 </div>
 <div class="card credential-card">
-<span class="credential-emoji">✦</span>
 <div class="credential-title" data-i18n="cred4">Weiterbildung</div>
 <div class="credential-description" data-i18n="cred4desc">BAMF-Zulassung zur Lehrtätigkeit in Integrationskursen</div>
 </div>
@@ -177,62 +147,112 @@
 </section>
 <section class="hidden" id="results">
 <div class="section-head">
-<span class="section-num">04</span>
+<span class="section-mark" aria-hidden="true"></span>
 <h2 class="section-title" data-i18n="resultsTitle">Bewertungen</h2>
 </div>
 <p class="section-intro" data-i18n="testimonialIntro">Das sagen meine Lernenden über unsere Zusammenarbeit: </p>
 <div class="testimonials" id="testimonialsContainer"><div class="card testimonial"><p class="testimonial-text">"Занятия с Екатериной — это редкое сочетание профессионализма и человеческого подхода. Она объясняет немецкий просто и понятно, всегда подстраивается под мой темп и цели. На уроках комфортно, интересно и есть ощущение реального прогресса. Отличный преподаватель, с которым хочется продолжать учиться."</p><div class="testimonial-meta"><span class="name">Сергей</span><span class="level">C1</span></div></div><div class="card testimonial"><p class="testimonial-text">"Я начала заниматься с Катей, зная на немецком только Hallo и Danke. Сейчас я работаю в немецкой организации, где все коллеги говорят только на немецком, и мы друг друга понимаем!"</p><div class="testimonial-meta"><span class="name">Ольга</span><span class="level">B2</span></div></div><div class="card testimonial"><p class="testimonial-text">"У меня был длинный и сложный путь изучения языка. Пробовала различные школы, платформы и репетиторов, но никак не могла найти правильный баланс, чтобы и интересно и полезно. По рекомендации подруги, начала заниматься с Катей и это полный восторг! Индивидуальный подход, четкая структура, грамотно подобранные домашние задания и проработка произношения.<br/>Репетитор моей мечты :)"</p><div class="testimonial-meta"><span class="name">Алёна</span><span class="level">B2</span></div></div></div>
-<button class="btn btn-ghost btn-show-more" data-i18n="showMore" id="showMoreBtn" style="display: none;" type="button">Alle anzeigen</button>
+<button class="btn btn-ghost btn-show-more" id="showMoreBtn" aria-controls="testimonialsContainer" aria-expanded="false" hidden type="button">Alle anzeigen</button>
 </section>
 <section class="hidden" id="contact">
 <div class="section-head">
-<span class="section-num">05</span>
+<span class="section-mark" aria-hidden="true"></span>
 <h2 class="section-title" data-i18n="contactTitle">Kontakt</h2>
 </div>
 <p class="section-intro" data-i18n="contactText">Wenn du mit dem Unterricht beginnen möchtest, kontaktiere mich gerne.</p>
 <div class="contact-grid">
-<a class="contact-btn contact-btn-mint" href="https://t.me/micio_78" rel="noopener noreferrer" target="_blank">
+<a class="contact-btn contact-btn-mint" data-contact="telegram" href="https://t.me/micio_78" rel="noopener noreferrer" target="_blank">
 <span class="contact-emoji">✈</span>
 <span class="contact-label">Telegram</span>
 <span class="contact-arrow">→</span>
 </a>
-<a class="contact-btn contact-btn-peach" href="https://wa.me/79602563715" rel="noopener noreferrer" target="_blank">
+<a class="contact-btn contact-btn-peach" data-contact="whatsapp" href="https://wa.me/79602563715" rel="noopener noreferrer" target="_blank">
 <span class="contact-emoji">☎</span>
 <span class="contact-label">WhatsApp</span>
 <span class="contact-arrow">→</span>
 </a>
-<div class="contact-email-card contact-btn-lilac">
-<a class="contact-email-link" id="gmailLink" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=e.v.raush%40gmail.com" rel="noopener noreferrer" target="_blank">
+<a class="contact-btn contact-btn-lilac" id="gmailLink" data-contact="gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=e.v.raush%40gmail.com" rel="noopener noreferrer" target="_blank">
 <span aria-hidden="true" class="contact-emoji">✉</span>
 <span class="contact-label">Gmail</span>
 <span aria-hidden="true" class="contact-arrow">→</span>
 </a>
-<button class="email-copy-button" id="copyEmailBtn" type="button" title="E-Mail-Adresse kopieren" hidden>
-    <svg class="email-copy-icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h1"/></svg>
-    <svg class="email-check-icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>
-    <span class="email-copy-label" data-i18n="copyEmail">E-Mail-Adresse kopieren</span>
-</button>
-<div class="email-copy-feedback" id="emailCopyFeedback">
-    <span class="email-copy-status" id="copyEmailStatus" role="status" aria-live="polite"></span>
-    <span id="emailAddress" class="email-address">e.v.raush@gmail.com</span>
-</div>
-</div>
 </div>
 </section>
 <footer>
 <p data-i18n="footer">© 2026 Catherine Raush</p>
 </footer>
 <div class="floating-contact">
-    <a class="floating-telegram" aria-label="Telegram" title="Telegram" href="https://t.me/micio_78" rel="noopener noreferrer" target="_blank">
+    <a class="floating-telegram" aria-label="Telegram" title="Telegram" data-contact="telegram" href="https://t.me/micio_78" rel="noopener noreferrer" target="_blank">
         <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M22 3.8 18.7 20c-.25 1.15-.95 1.43-1.92.89l-5.01-3.7-2.42 2.33c-.27.27-.49.49-1 .49l.36-5.1L18 6.53c.4-.36-.09-.56-.62-.21L5.91 13.54.97 12c-1.07-.34-1.09-1.07.22-1.58L20.51 2.97c.89-.33 1.67.22 1.49.83Z"/></svg>
     </a>
-    <a class="floating-whatsapp" aria-label="WhatsApp" title="WhatsApp" href="https://wa.me/79602563715" rel="noopener noreferrer" target="_blank">
+    <a class="floating-whatsapp" aria-label="WhatsApp" title="WhatsApp" data-contact="whatsapp" href="https://wa.me/79602563715" rel="noopener noreferrer" target="_blank">
         <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.57 14.85L2 22l5.28-1.38A9.93 9.93 0 1 0 12.04 2Zm0 18.07a8.15 8.15 0 0 1-4.15-1.14l-.3-.18-3.13.82.84-3.05-.2-.32a8.19 8.19 0 1 1 6.94 3.87Z"/><path d="M9.07 7.07c-.18-.41-.37-.42-.54-.43h-.46c-.17 0-.43.06-.65.31-.23.24-.86.83-.86 2.02s.88 2.35 1 2.51c.12.16 1.72 2.62 4.17 3.68.58.25 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.44-.59 1.65-1.15.2-.57.2-1.05.14-1.15-.06-.1-.22-.16-.47-.28l-1.68-.79c-.23-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.53.06-.24-.12-1.02-.38-1.94-1.2-.71-.63-1.2-1.42-1.34-1.66-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42l-.8-1.87Z"/></svg>
     </a>
-    <a class="floating-gmail" aria-label="Gmail" title="Gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=e.v.raush%40gmail.com" rel="noopener noreferrer" target="_blank">
+    <a class="floating-gmail" aria-label="Gmail" title="Gmail" data-contact="gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=e.v.raush%40gmail.com" rel="noopener noreferrer" target="_blank">
         <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="#4285F4" d="M2 19h3.5V9.5L0 5.4V17c0 1.1.9 2 2 2Z"/><path fill="#34A853" d="M18.5 19H22a2 2 0 0 0 2-2V5.4l-5.5 4.1Z"/><path fill="#EA4335" d="M5.5 9.5 12 14.4l6.5-4.9V3.7L12 8.6 5.5 3.7Z"/><path fill="#C5221F" d="M0 5.4v.4l5.5 4.1V3.7L3.8 2.4A2.4 2.4 0 0 0 0 4.3Z"/><path fill="#FBBC04" d="M18.5 3.7v6.2L24 5.8V4.3a2.4 2.4 0 0 0-3.8-1.9Z"/></svg>
     </a>
 </div>
-<script defer="" src="script.js"></script>
+<dialog class="intro-dialog" id="introDialog" aria-labelledby="introTitle">
+    <button class="intro-close" id="introClose" type="button" aria-label="Schließen">×</button>
+    <div class="intro-heading">
+        <span class="intro-channel" id="introChannel"></span>
+        <h2 id="introTitle" data-i18n="introTitle">Lernen wir uns kennen!</h2>
+        <p data-i18n="introText">Erzähl mir ein wenig von dir, damit ich deine Ziele und Wünsche besser verstehen kann.</p>
+    </div>
+    <div id="introChoice" class="intro-actions">
+        <button type="button" class="btn btn-primary" id="introStart" data-i18n="introStart">Kurzen Fragebogen ausfüllen</button>
+        <a class="btn btn-ghost intro-direct" id="introDirect" target="_blank" rel="noopener noreferrer" data-i18n="introDirect">Direkt schreiben</a>
+        <p class="intro-hint" data-i18n="introOptional">Freiwillig · ca. 1–2 Minuten</p>
+    </div>
+    <form id="introForm" hidden>
+        <p class="intro-hint" data-i18n="introFieldsOptional">Alle Fragen sind freiwillig.</p>
+        <label for="introName" data-i18n="introName">Wie heißt du?</label>
+        <input id="introName" name="name" type="text" autocomplete="given-name" maxlength="80"/>
+        <label for="introSource" data-i18n="introSource">Wie hast du von mir erfahren?</label>
+        <select id="introSource" name="source">
+            <option value="" data-i18n="introChoose">Bitte wählen</option>
+            <option value="recommendation" data-i18n="sourceRecommendation">Empfehlung</option>
+            <option value="social" data-i18n="sourceSocial">Soziale Medien</option>
+            <option value="search" data-i18n="sourceSearch">Internetsuche</option>
+            <option value="other" data-i18n="introOther">Sonstiges</option>
+        </select>
+        <label for="introLevel" data-i18n="introLevel">Wie gut ist dein Deutsch?</label>
+        <select id="introLevel" name="level">
+            <option value="" data-i18n="introChoose">Bitte wählen</option>
+            <option value="beginner" data-i18n="levelBeginner">Anfänger/in ohne Vorkenntnisse</option>
+            <option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option>
+            <option value="unknown" data-i18n="levelUnknown">Ich weiß es nicht</option>
+        </select>
+        <label for="introGoal" data-i18n="introGoal">Was ist dein Lernziel?</label>
+        <select id="introGoal" name="goal">
+            <option value="" data-i18n="introChoose">Bitte wählen</option>
+            <option value="move" data-i18n="goalMove">Umzug</option>
+            <option value="work" data-i18n="goalWork">Beruf</option>
+            <option value="study" data-i18n="goalStudy">Studium</option>
+            <option value="exam" data-i18n="goalExam">Prüfungsvorbereitung</option>
+            <option value="citizenship" data-i18n="goalCitizenship">Einbürgerung</option>
+            <option value="conversation" data-i18n="goalConversation">Freies Sprechen</option>
+            <option value="personal" data-i18n="goalPersonal">Persönliches Interesse</option>
+            <option value="other" data-i18n="introOther">Sonstiges</option>
+        </select>
+        <label for="introExperience" data-i18n="introExperience">Welche Erfahrungen hast du bisher beim Deutschlernen gemacht?</label>
+        <textarea id="introExperience" name="experience" rows="3" maxlength="500"></textarea>
+        <p class="intro-hint" data-i18n="introPrivacy">Deine Antworten werden nicht auf dieser Website gespeichert. Du entscheidest selbst, ob du die Nachricht abschickst.</p>
+        <div class="intro-actions">
+            <button class="btn btn-primary" type="submit"><span data-i18n="introContinue">Weiter zu</span> <span id="introContinueChannel"></span></button>
+            <button class="intro-back" id="introBack" type="button" data-i18n="introBack">Zurück</button>
+        </div>
+    </form>
+    <div id="introResult" hidden>
+        <p data-i18n="introReady">Deine Nachricht ist vorbereitet. Prüfe sie in der gewählten App und sende sie selbst ab.</p>
+        <label for="introDraft" data-i18n="introFallback">Falls der Text nicht übernommen wird, kannst du ihn hier kopieren:</label>
+        <textarea id="introDraft" rows="5" readonly></textarea>
+        <div class="intro-actions">
+            <a class="btn btn-primary" id="introOpenDraft" target="_blank" rel="noopener noreferrer"><span data-i18n="introContinue">Weiter zu</span> <span id="introDraftChannel"></span></a>
+            <button class="intro-back" id="introEdit" type="button" data-i18n="introEdit">Antworten bearbeiten</button>
+        </div>
+    </div>
+</dialog>
+<script defer="" src="script.js?v=12"></script>
 </body>
 </html>
