@@ -96,7 +96,7 @@ const translations = {
         "introLabelExperience": "Bisherige Lernerfahrung"
     },
     "ru": {
-        "subtitle": "Немецкий язык — понятно и эффективно",
+        "subtitle": "Немецкий язык – понятно и эффективно",
         "cta": "Написать мне",
         "cta2": "Смотреть курсы",
         "navAbout": "Обо мне",
@@ -600,7 +600,7 @@ const reviewsData = [
         name: "Евгения",
         lang: "ru",
         text: " Я занимаюсь с Катей уже около пяти лет. Когда мы начали, мои знания немецкого были совсем базовыми, и за это время я вижу, какой большой путь мы прошли и насколько увереннее стал мой язык. Немецкий нужен мне как в повседневной жизни, так и в работе, поэтому я особенно ценю, что наши занятия не ограничиваются упражнениями из учебника. Катя всегда адаптирует уроки под мои цели, потребности и необходимую мне лексику, а также учитывает мои интересы и увлечения. Благодаря этому занятия проходят легко и увлекательно: мы обсуждаем темы, которые мне действительно интересны и близки, одновременно закрепляя грамматику и материал текущего урока. Такой подход помогает не только учить язык, но и сразу использовать его в реальной жизни. Я очень благодарна Кате за её профессионализм, индивидуальный подход и поддержку на протяжении всех этих лет",
-        level: "A2",
+        level: "B1",
         translations: {
             de: { name: "Jewgenija", text: "Ich lerne schon seit etwa fünf Jahren mit Katja. Als wir angefangen haben, hatte ich nur sehr grundlegende Deutschkenntnisse. Heute sehe ich, wie weit wir in dieser Zeit gekommen sind und wie viel sicherer ich im Umgang mit der Sprache geworden bin. Ich brauche Deutsch sowohl im Alltag als auch im Beruf. Deshalb schätze ich es besonders, dass unser Unterricht nicht auf Lehrbuchübungen beschränkt ist. Katja passt den Unterricht immer an meine Ziele, Bedürfnisse und den Wortschatz an, den ich brauche, und berücksichtigt auch meine Interessen und Hobbys. Dadurch ist der Unterricht ungezwungen und spannend: Wir sprechen über Themen, die mich wirklich interessieren und mir persönlich wichtig sind, und festigen dabei die Grammatik und den Stoff der jeweiligen Stunde. Dieser Ansatz hilft mir nicht nur, die Sprache zu lernen, sondern sie auch direkt im Alltag anzuwenden. Ich bin Katja sehr dankbar für ihre Professionalität, ihren individuellen Ansatz und ihre Unterstützung all die Jahre." },
             en: { name: "Evgenia", text: "I’ve been taking lessons with Katya for about five years now. When we started, my German was very basic, and looking back, I can see how far we’ve come and how much more confident I’ve become in using the language. I need German both in everyday life and at work, so I especially appreciate that our lessons go beyond textbook exercises. Katya always adapts the lessons to my goals, needs and the vocabulary I need, while also taking my interests and hobbies into account. This makes the lessons relaxed and engaging: we discuss topics that genuinely interest me and are personally relevant to me, while reinforcing grammar and the material from the current lesson. This approach helps me not only learn the language but also put it into practice straight away in real life. I’m very grateful to Katya for her professionalism, individual approach and support throughout all these years." },
@@ -613,7 +613,7 @@ const reviewsData = [
         name: "Игорь",
         lang: "ru",
         text: "Нравится и интересно. Чувствуется прогресс и только моя лень замедляет прогресс",
-        level: "B1",
+        level: "B2",
         translations: {
             de: { name: "Igor", text: "Der Unterricht gefällt mir und ist interessant. Ich merke, dass ich Fortschritte mache – nur meine eigene Faulheit bremst mich dabei." },
             en: { name: "Igor", text: "I enjoy the lessons and find them interesting. I can feel the progress I’m making, and the only thing slowing me down is my own laziness." },

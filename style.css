@@ -755,8 +755,12 @@ html.reveal-enabled .hidden:focus-within, html.reveal-enabled .hidden:target { o
 }
 .review-read-more:hover { text-decoration: underline; text-underline-offset: 3px; }
 .btn-show-more { justify-content: center; text-align: center; max-width: 100%; }
-.btn-show-more::after { content: '⌄'; font-size: 19px; line-height: 1; }
-.btn-show-more[aria-expanded="true"]::after { content: '⌃'; }
+.btn-show-more::after { content: '→';
+    font-size: 15px;
+    line-height: 1;
+    transform: rotate(90deg);
+    transition: transform 0.2s;}
+.btn-show-more[aria-expanded="true"]::after { transform: rotate(-90deg); }
 @media (max-width: 1000px) { .testimonials { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .testimonials { grid-template-columns: minmax(0, 1fr); } }
 @media (min-width: 1001px) { .testimonial { padding: 22px; } }
